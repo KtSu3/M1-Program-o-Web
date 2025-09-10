@@ -1,0 +1,93 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+    padding: 2vh;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 2vh;
+}
+
+.section-painel {
+    gap: 10rem;
+}
+
+.cards-painel {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3vh;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#add-block {
+    display: block;
+    margin-left: auto;
+    margin-bottom: 2vh;
+    padding: 0.8em 1.2em;
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#add-block:hover {
+    background-color: #45a049;
+}
+
+.section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.card {
+    background-color: antiquewhite;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 200px;
+    padding: 1rem;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card h4 {
+    margin-bottom: 0.5rem;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.card ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.card li {
+    background-color: #fff;
+    margin: 0.3em 0;
+    padding: 0.4em;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 0.9em;
+}
