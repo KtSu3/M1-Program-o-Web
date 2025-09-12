@@ -1,130 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reserva de Salas</title>
-    <link rel="stylesheet" href="./style.css">
+    <title>Gerenciador de Salas</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <h1>Sistema de Reservas</h1>
 
-    <h1>Painel Admin</h1>
-    <div class="section-painel">
-        <div class="cards-painel">
-
-            <button id="add-block"> Adicionar Bloco</button>
-
-            <section class="section">
-                <article class="card">
-                    <h4>Bloco A</h4>
-                    <ul>
-                        <li>Sala 1</li>
-                        <li>Sala 2</li>
-                        <li>Sala 3</li>
-                        <li>Sala 4</li>
-                        <li>Sala 5</li>
-                    </ul>
-                </article>
-                <article class="card">
-                    <h4>Bloco B</h4>
-                    <ul>
-                        <li>Sala 1</li>
-                        <li>Sala 2</li>
-                        <li>Sala 3</li>
-                        <li>Sala 4</li>
-                        <li>Sala 5</li>
-                    </ul>
-                </article>
-                <article class="card">
-                    <h4>Bloco C</h4>
-                    <ul>
-                        <li>Sala 1</li>
-                        <li>Sala 2</li>
-                        <li>Sala 3</li>
-                        <li>Sala 4</li>
-                        <li>Sala 5</li>
-                    </ul>
-                </article>
-                <article class="card">
-                    <h4>Bloco D</h4>
-                    <ul>
-                        <li>Sala 1</li>
-                        <li>Sala 2</li>
-                        <li>Sala 3</li>
-                        <li>Sala 4</li>
-                        <li>Sala 5</li>
-                    </ul>
-                </article>
-                <article class="card">
-                    <h4>Bloco E</h4>
-                    <ul>
-                        <li>Sala 1</li>
-                        <li>Sala 2</li>
-                        <li>Sala 3</li>
-                        <li>Sala 4</li>
-                        <li>Sala 5</li>
-                    </ul>
-                </article>
+    <div class="container">
+        <div class="section">
+            <h2>Gerenciar Salas</h2>
+            <form id="addRoomForm">
+                <input type="text" id="roomName" placeholder="Nome da Sala" required>
+                <input type="text" id="roomBuilding" placeholder="Prédio" required>
+                <input type="number" id="roomCapacity" placeholder="Capacidade" required>
+                <input type="text" id="roomResources" placeholder="Recursos (separados por vírgula)">
+                <button type="submit">Adicionar Sala</button>
+            </form>
+            <h3>Salas Disponíveis</h3>
+            <div id="roomsList" class="list-container"></div>
         </div>
-        <div class="cards-painel">
 
-            <button id="add-block">Reservar Salas</button>
-
-            <section class="section">
-                <article class="card">
-                    <h4>Bloco A</h4>
-                    <ul>
-                        <li>Sala 1</li>
-                        <li>Sala 2</li>
-                        <li>Sala 3</li>
-                        <li>Sala 4</li>
-                        <li>Sala 5</li>
-                    </ul>
-                </article>
-                <article class="card">
-                    <h4>Bloco B</h4>
-                    <ul>
-                        <li>Sala 1</li>
-                        <li>Sala 2</li>
-                        <li>Sala 3</li>
-                        <li>Sala 4</li>
-                        <li>Sala 5</li>
-                    </ul>
-                </article>
-                <article class="card">
-                    <h4>Bloco C</h4>
-                    <ul>
-                        <li>Sala 1</li>
-                        <li>Sala 2</li>
-                        <li>Sala 3</li>
-                        <li>Sala 4</li>
-                        <li>Sala 5</li>
-                    </ul>
-                </article>
-                <article class="card">
-                    <h4>Bloco D</h4>
-                    <ul>
-                        <li>Sala 1</li>
-                        <li>Sala 2</li>
-                        <li>Sala 3</li>
-                        <li>Sala 4</li>
-                        <li>Sala 5</li>
-                    </ul>
-                </article>
-                <article class="card">
-                    <h4>Bloco E</h4>
-                    <ul>
-                        <li>Sala 1</li>
-                        <li>Sala 2</li>
-                        <li>Sala 3</li>
-                        <li>Sala 4</li>
-                        <li>Sala 5</li>
-                    </ul>
-                </article>
+        <div class="section">
+            <h2>Gerenciar Reservas</h2>
+            <form id="addReservationForm">
+                <select id="roomId" required>
+                    <option value="">Selecione uma sala...</option>
+                </select>
+                <input type="text" id="reservationTitle" placeholder="Título da Reserva" required>
+                <input type="datetime-local" id="reservationStart" required>
+                <input type="datetime-local" id="reservationEnd" required>
+                <input type="text" id="reservationRequester" placeholder="Solicitante" required>
+                <button type="submit">Criar Reserva</button>
+            </form>
+            <h3>Reservas Atuais</h3>
+            <div id="reservationsList" class="list-container"></div>
         </div>
     </div>
-        
-     
-    
+
+    <script src="script.js"></script>
 </body>
 </html>
